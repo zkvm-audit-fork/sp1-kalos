@@ -30,26 +30,26 @@ debug = true
 debug-assertions = true
 
 [workspace.dependencies]
-p3-air = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
-p3-field = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
-p3-commit = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
-p3-matrix = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
+p3-air = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-field = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-commit = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-matrix = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
 p3-baby-bear = { git = "https://github.com/Plonky3/Plonky3.git", features = [
   "nightly-features",
-], branch = "sp1" }
-p3-util = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
-p3-challenger = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
-p3-dft = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
-p3-fri = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
-p3-keccak = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
-p3-keccak-air = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
-p3-blake3 = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
-p3-merkle-tree = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
-p3-poseidon2 = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
-p3-symmetric = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
-p3-uni-stark = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
-p3-maybe-rayon = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
-p3-bn254-fr = { git = "https://github.com/Plonky3/Plonky3.git", branch = "sp1" }
+], rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-util = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-challenger = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-dft = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-fri = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-keccak = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-keccak-air = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-blake3 = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-merkle-tree = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-poseidon2 = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-symmetric = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-uni-stark = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-maybe-rayon = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
+p3-bn254-fr = { git = "https://github.com/Plonky3/Plonky3.git", rev = "da0489b75025ec17f1100952694d8b7879c2b43e" }
 
 # For local development. 
 
